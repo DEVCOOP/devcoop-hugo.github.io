@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Calque_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="50px" height="50px" viewBox="0 0 50 50" enable-background="new 0 0 50 50" xml:space="preserve">
+<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="35.5137" y1="45.6758" x2="12.2909" y2="2.0001">
+	<stop  offset="0.0423" style="stop-color:#E33A3A"/>
+	<stop  offset="0.1137" style="stop-color:#E6573E"/>
+	<stop  offset="0.2667" style="stop-color:#F09546"/>
+	<stop  offset="0.4153" style="stop-color:#FCCD49"/>
+	<stop  offset="0.4196" style="stop-color:#FBCD49"/>
+	<stop  offset="0.5193" style="stop-color:#DECE43"/>
+	<stop  offset="0.6095" style="stop-color:#C6CD40"/>
+	<stop  offset="0.6864" style="stop-color:#B5CC3F"/>
+	<stop  offset="0.7409" style="stop-color:#AFCB3F"/>
+	<stop  offset="0.7976" style="stop-color:#9DC47A"/>
+	<stop  offset="0.8695" style="stop-color:#85BDAE"/>
+	<stop  offset="0.9296" style="stop-color:#71B7CD"/>
+	<stop  offset="0.9748" style="stop-color:#63B3DE"/>
+	<stop  offset="1" style="stop-color:#5DB2E4"/>
+</linearGradient>
+<path fill="url(#SVGID_1_)" d="M47.436,15.507c3.209,8.2,1.503,17.88-5.124,24.505c-8.926,8.927-23.398,8.927-32.325,0.001
+	c-8.927-8.927-8.928-23.399,0-32.327c6.628-6.629,16.316-8.334,24.519-5.117C25.477-1.309,14.593,0.433,7.231,7.794
+	c-9.641,9.641-9.641,25.332,0,34.972c9.643,9.644,25.333,9.644,34.976,0.002C49.563,35.411,51.307,24.533,47.436,15.507z"/>
+<g>
+	<linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="25.6743" y1="35.2773" x2="25.6743" y2="14.5938">
+		<stop  offset="0.0423" style="stop-color:#E33A3A"/>
+		<stop  offset="0.1031" style="stop-color:#E6573E"/>
+		<stop  offset="0.2332" style="stop-color:#F09546"/>
+		<stop  offset="0.3597" style="stop-color:#FCCD49"/>
+		<stop  offset="0.4468" style="stop-color:#E4CE44"/>
+		<stop  offset="0.5462" style="stop-color:#C9CE40"/>
+		<stop  offset="0.6283" style="stop-color:#B6CC3F"/>
+		<stop  offset="0.6821" style="stop-color:#AFCB3F"/>
+		<stop  offset="0.7545" style="stop-color:#9FC574"/>
+		<stop  offset="0.9248" style="stop-color:#73B8CA"/>
+		<stop  offset="1" style="stop-color:#5DB2E4"/>
+	</linearGradient>
+	<ellipse fill="url(#SVGID_2_)" cx="25.674" cy="15.323" rx="2.366" ry="2.694"/>
+	<linearGradient id="SVGID_3_" gradientUnits="userSpaceOnUse" x1="25.6738" y1="35.2744" x2="25.6738" y2="14.593">
+		<stop  offset="0.0423" style="stop-color:#E33A3A"/>
+		<stop  offset="0.1031" style="stop-color:#E6573E"/>
+		<stop  offset="0.2332" style="stop-color:#F09546"/>
+		<stop  offset="0.3597" style="stop-color:#FCCD49"/>
+		<stop  offset="0.4468" style="stop-color:#E4CE44"/>
+		<stop  offset="0.5462" style="stop-color:#C9CE40"/>
+		<stop  offset="0.6283" style="stop-color:#B6CC3F"/>
+		<stop  offset="0.6821" style="stop-color:#AFCB3F"/>
+		<stop  offset="0.7545" style="stop-color:#9FC574"/>
+		<stop  offset="0.9248" style="stop-color:#73B8CA"/>
+		<stop  offset="1" style="stop-color:#5DB2E4"/>
+	</linearGradient>
+	<path fill="url(#SVGID_3_)" d="M39.377,15.724c-8.627-1.526-9.473,3.346-13.703,3.329h0c-4.231,0.018-5.076-4.855-13.703-3.329
+		c5.143-0.909,11.384,2.719,11.54,9.824c-0.117,6.802-5.711,8.525-7.285,11.621c0,0,4.995-5.25,9.448-5.292
+		c4.455,0.042,9.45,5.292,9.45,5.292c-1.575-3.096-7.17-4.819-7.286-11.621C27.992,18.443,34.234,14.815,39.377,15.724z"/>
+</g>
+</svg>
